@@ -1,0 +1,44 @@
+# Dependencias
+node_modules/
+.npm
+
+# Build
+dist/
+build/
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backups
+*.backup*
+*.bak
+
+# PM2
+.pm2/
+
+# Temporal
+tmp/
+temp/
